@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>MF ESPORTS</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+
+      margin:0;
+
+      padding:0;
+
+      box-sizing:border-box;
+
+      font-family:'Poppins',sans-serif;
+
+      scroll-behavior:smooth;
+
+    }
+
+    body{
+
+      background:#050505;
+
+      color:white;
+
+      overflow-x:hidden;
+
+    }
+
+    /* Animated Background */
+
+    body::before{
+
+      content:'';
+
+      position:fixed;
+
+      width:100%;
+
+      height:100%;
+
+      background:
+
+      radial-gradient(circle at top left,#ff000044,transparent 25%),
+
+      radial-gradient(circle at bottom right,#7a00ff44,transparent 25%),
+
+      linear-gradient(135deg,#050505,#0b0015,#050505);
+
+      z-index:-2;
+
+    }
+
+    .particles{
+
+      position:fixed;
+
+      width:100%;
+
+      height:100%;
+
+      overflow:hidden;
+
+      z-index:-1;
+
+    }
+
+    .particles span{
+
+      position:absolute;
+
+      width:4px;
+
+      height:4px;
+
+      background:white;
+
+      border-radius:50%;
+
+      animation:animate 15s linear infinite;
+
+      opacity:0.6;
+
+    }
+
+    @keyframes animate{
+
+      0%{
+
+        transform:translateY(100vh) scale(0);
+
+      }
+
+      100%{
+
+        transform:translateY(-10vh) scale(1);
+
+      }
+
+    }
+
+    header{
+
+      position:sticky;
+
+      top:0;
+
+      z-index:1000;
+
+      display:flex;
+
+      justify-content:space-between;
+
+      align-items:center;
+
+      padding:20px 8%;
+
+      backdrop-filter:blur(15px);
+
+      background:rgba(255,255,255,0.04);
+
+      border-bottom:1px solid rgba(255,255,255,0.1);
+
+    }
+
+    .logo{
+
+      font-size:42px;
+
+      font-weight:900;
+
+      letter-spacing:3px;
+
+      background:linear-gradient(to right,#ff0000,#ffd000,#7a00ff);
+
+      -webkit-background-clip:text;
+
+      -webkit-text-fill-color:transparent;
+
+      text-shadow:0 0 30px rgba(255,255,255,0.3);
+
+    }
+
+    nav{
+
+      display:flex;
+
+      gap:15px;
+
+      flex-wrap:wrap;
+
+    }
+
+    nav a{
+
+      text-decoration:none;
+
+      color:white;
+
+      padding:12px 24px;
+
+      border-radius:50px;
+
+      font-weight:600;
+
+      transition:0.4s;
+
+    }
+
+    .yt-btn{
+
+      background:#ff0000;
+
+      box-shadow:0 0 20px #ff000088;
+
+    }
+
+    .wa-btn{
+
+      background:#00b33c;
+
+      box-shadow:0 0 20px #00ff5588;
+
+    }
+
+    nav a:hover{
+
+      transform:translateY(-5px) scale(1.07);
+
+    }
+
+    /* HERO */
+
+    .hero{
+
+      min-height:100vh;
+
+      display:flex;
+
+      align-items:center;
+
+      justify-content:center;
+
+      text-align:center;
+
+      padding:80px 8%;
+
+    }
+
+    .hero-content{
+
+      max-width:1000px;
+
+      animation:fadeUp 1.2s ease;
+
+    }
+
+    .tag{
+
+      display:inline-block;
+
+      padding:12px 30px;
+
+      border-radius:50px;
+
+      background:#ff000022;
+
+      border:1px solid #ff0000;
+
+      color:#ff6666;
+
+      font-weight:700;
+
+      margin-bottom:30px;
+
+      animation:pulse 2s infinite;
+
+    }
+
+    .hero h1{
+
+      font-size:85px;
+
+      line-height:1.1;
+
+      font-weight:900;
+
+      margin-bottom:25px;
+
+    }
+
+    .hero h1 span{
+
+      color:#ffd000;
+
+      text-shadow:0 0 30px #ffd000;
+
+    }
+
+    .hero p{
+
+      font-size:22px;
+
+      color:#ddd;
+
+      line-height:1.9;
+
+      margin-bottom:45px;
+
+    }
+
+    .join-btn{
+
+      display:inline-block;
+
+      text-decoration:none;
+
+      color:white;
+
+      padding:18px 45px;
+
+      border-radius:60px;
+
+      background:linear-gradient(to right,#ff0000,#ff7300);
+
+      font-size:20px;
+
+      font-weight:700;
+
+      transition:0.4s;
+
+      box-shadow:0 0 30px rgba(255,0,0,0.5);
+
+    }
+
+    .join-btn:hover{
+
+      transform:scale(1.08);
+
+      box-shadow:0 0 50px rgba(255,80,0,0.9);
+
+    }
+
+    /* CARDS */
+
+    .section{
+
+      padding:100px 8%;
+
+    }
+
+    .section-title{
+
+      text-align:center;
+
+      font-size:60px;
+
+      font-weight:900;
+
+      margin-bottom:70px;
+
+    }
+
+    .cards{
+
+      display:grid;
+
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+      gap:30px;
+
+    }
+
+    .card{
+
+      background:rgba(255,255,255,0.05);
+
+      border:1px solid rgba(255,255,255,0.1);
+
+      padding:40px;
+
+      border-radius:30px;
+
+      transition:0.4s;
+
+      backdrop-filter:blur(10px);
+
+      box-shadow:0 0 25px rgba(255,255,255,0.04);
+
+      text-align:center;
+
+    }
+
+    .card:hover{
+
+      transform:translateY(-12px);
+
+      background:linear-gradient(135deg,#ff000022,#7a00ff22);
+
+      box-shadow:0 0 35px rgba(255,0,255,0.3);
+
+    }
+
+    .card h2{
+
+      font-size:45px;
+
+      margin-bottom:10px;
+
+      color:#ffd000;
+
+    }
+
+    .card p{
+
+      color:#ddd;
+
+      font-size:18px;
+
+    }
+
+    /* FEATURES */
+
+    .features{
+
+      display:grid;
+
+      grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+      gap:30px;
+
+    }
+
+    .feature-box{
+
+      padding:35px;
+
+      border-radius:25px;
+
+      background:rgba(255,255,255,0.05);
+
+      border:1px solid rgba(255,255,255,0.1);
+
+      transition:0.4s;
+
+    }
+
+    .feature-box:hover{
+
+      transform:translateY(-10px);
+
+      background:linear-gradient(135deg,#ff000022,#7a00ff22);
+
+    }
+
+    .feature-box h3{
+
+      font-size:25px;
+
+      margin-bottom:15px;
+
+      color:#ffd000;
+
+    }
+
+    .feature-box p{
+
+      color:#ccc;
+
+      line-height:1.7;
+
+    }
+
+    /* TOURNAMENT */
+
+    .tournament{
+
+      max-width:900px;
+
+      margin:auto;
+
+      text-align:center;
+
+      background:rgba(255,255,255,0.05);
+
+      border-radius:35px;
+
+      padding:60px;
+
+      border:1px solid rgba(255,255,255,0.1);
+
+      box-shadow:0 0 50px rgba(255,0,255,0.2);
+
+    }
+
+    .date{
+
+      font-size:28px;
+
+      margin:25px 0;
+
+      color:#00ffcc;
+
+      font-weight:700;
+
+    }
+
+    .entry{
+
+      font-size:50px;
+
+      color:#ffd000;
+
+      font-weight:900;
+
+      margin:30px 0;
+
+    }
+
+    .pay-btn{
+
+      display:inline-block;
+
+      margin-top:30px;
+
+      text-decoration:none;
+
+      color:white;
+
+      background:linear-gradient(to right,#00c853,#00e676);
+
+      padding:18px 45px;
+
+      border-radius:60px;
+
+      font-size:22px;
+
+      font-weight:700;
+
+      transition:0.4s;
+
+      box-shadow:0 0 30px rgba(0,255,100,0.5);
+
+    }
+
+    .pay-btn:hover{
+
+      transform:scale(1.08);
+
+      box-shadow:0 0 45px rgba(0,255,100,0.8);
+
+    }
+
+    footer{
+
+      text-align:center;
+
+      padding:30px;
+
+      color:#aaa;
+
+      border-top:1px solid rgba(255,255,255,0.08);
+
+      margin-top:50px;
+
+    }
+
+    /* ANIMATIONS */
+
+    @keyframes fadeUp{
+
+      from{
+
+        opacity:0;
+
+        transform:translateY(50px);
+
+      }
+
+      to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+      }
+
+    }
+
+    @keyframes pulse{
+
+      0%{transform:scale(1);}
+
+      50%{transform:scale(1.05);}
+
+      100%{transform:scale(1);}
+
+    }
+
+    /* MOBILE */
+
+    @media(max-width:768px){
+
+      .hero h1{
+
+        font-size:52px;
+
+      }
+
+      .hero p{
+
+        font-size:18px;
+
+      }
+
+      header{
+
+        flex-direction:column;
+
+        gap:20px;
+
+      }
+
+      .section-title{
+
+        font-size:40px;
+
+      }
+
+      .tournament{
+
+        padding:35px;
+
+      }
+
+      .entry{
+
+        font-size:40px;
+
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- PARTICLES -->
+
+  <div class="particles">
+
+    <span style="left:10%;animation-duration:8s;"></span>
+
+    <span style="left:20%;animation-duration:12s;"></span>
+
+    <span style="left:30%;animation-duration:7s;"></span>
+
+    <span style="left:40%;animation-duration:10s;"></span>
+
+    <span style="left:50%;animation-duration:6s;"></span>
+
+    <span style="left:60%;animation-duration:14s;"></span>
+
+    <span style="left:70%;animation-duration:9s;"></span>
+
+    <span style="left:80%;animation-duration:13s;"></span>
+
+    <span style="left:90%;animation-duration:11s;"></span>
+
+  </div>
+
+  <!-- HEADER -->
+
+  <header>
+
+    <div class="logo">MF ESPORTS</div>
+
+    <nav>
+
+      <!-- REPLACE YOUR LINKS -->
+
+      <a href="https://youtube.com/@mf-ankush?si=Qq4lB6v654CVzwnV"
+
+      target="_blank"
+
+      class="yt-btn">
+
+      YouTube
+
+      </a>
+
+      <a href="https://chat.whatsapp.com/C5d92UqpPkE8dyvmD004VK"
+
+      target="_blank"
+
+      class="wa-btn">
+
+      WhatsApp Group
+
+      </a>
+
+    </nav>
+
+  </header>
+
+  <!-- HERO -->
+
+  <section class="hero">
+
+    <div class="hero-content">
+
+      <div class="tag">
+
+        🔥 SOLO BR TOURNAMENT • 50 PLAYER CUSTOM • CASH PRIZES 🔥
+
+      </div>
+
+      <h1>
+
+        WELCOME TO <span>MF ESPORTS</span>
+
+      </h1>
+
+      <p>
+
+        India's next-level esports community is here.
+
+        Join the most intense SOLO BR Tournament,
+
+        dominate the battlefield, defeat top players,
+
+        and win real cash prizes in premium custom rooms.
+
+      </p>
+
+      <a href="#tournament" class="join-btn">
+
+        JOIN TOURNAMENT
+
+      </a>
+
+    </div>
+
+  </section>
+
+  <!-- PRIZE SECTION -->
+
+  <section class="section">
+
+    <h2 class="section-title">
+
+      Prize Pool
+
+    </h2>
+
+    <div class="cards">
+
+      <div class="card">
+
+        <h2>₹160</h2>
+
+        <p>1st Prize Winner</p>
+
+      </div>
+
+      <div class="card">
+
+        <h2>₹80</h2>
+
+        <p>2nd Prize Winner</p>
+
+      </div>
+
+      <div class="card">
+
+        <h2>₹50</h2>
+
+        <p>3rd Prize Winner</p>
+
+      </div>
+
+      <div class="card">
+
+        <h2>50</h2>
+
+        <p>Players Custom Room</p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- FEATURES -->
+
+  <section class="section">
+
+    <h2 class="section-title">
+
+      Why MF ESPORTS?
+
+    </h2>
+
+    <div class="features">
+
+      <div class="feature-box">
+
+        <h3>⚡ Professional Hosting</h3>
+
+        <p>
+
+          Smooth custom rooms, fair gameplay,
+
+          and premium tournament management.
+
+        </p>
+
+      </div>
+
+      <div class="feature-box">
+
+        <h3>🔥 Intense Competition</h3>
+
+        <p>
+
+          Fight against skilled players and prove
+
+          yourself in the battlefield.
+
+        </p>
+
+      </div>
+
+      <div class="feature-box">
+
+        <h3>🏆 Reward in redeem codes</h3>
+
+        <p>
+
+          Win exciting prize money and become
+
+          the champion of MF ESPORTS.
+
+        </p>
+
+      </div>
+
+      <div class="feature-box">
+
+        <h3>🎮 Premium Community</h3>
+
+        <p>
+
+          Join one of the fastest growing gaming
+
+          communities and play daily events.
+
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- TOURNAMENT -->
+
+  <section class="section" id="tournament">
+
+    <div class="tournament">
+
+      <h2 class="section-title">
+
+        Tournament Details
+
+      </h2>
+
+      <p class="date">
+
+        📅 Tournament Date: For getting daily update subscribe my YouTube channel
+
+      </p>
+
+      <p style="font-size:22px;color:#ddd;line-height:1.8;">
+
+        SOLO BR Tournament will be conducted
+
+        with a full 50-player custom room.
+
+      </p>
+
+      <div class="entry">
+
+        Please support me financially by sending me some money
+
+      </div>
+
+      <p style="color:#bbb;font-size:18px;">
+
+        And please subscribe my YouTube channel.
+
+      </p>
+
+      <!-- PAYMENT LINK -->
+
+      <a href="upi://pay?pa=bhartispaceresearchorganizatio@oksbi"
+
+      target="_blank"
+
+      class="pay-btn">
+
+      PAY NOW
+
+      </a>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer>
+
+    © 2026 MF ESPORTS | All Rights Reserved
+
+  </footer>
+
+</body>
+
+</html>
+    
+  </body>
+  
+</html>
